@@ -1,8 +1,8 @@
 function About() {
   return (
     <div>
-      <h2>About Page ℹ️</h2>
-      <p>This app displays dynamic cards using JSON data.</p>
+      <h1>About Page ℹ️</h1>
+      <h2>Welcome to my React Card Gallery!!!!!</h2>
     </div>
   );
 }
